@@ -1175,19 +1175,35 @@ body.nav-open { overflow: hidden; }
 .collab-img-wrapper {
   width: 110px;
   height: 110px;
+  min-width: 110px;  /* Evita que se encoja horizontalmente */
+  min-height: 110px; /* Evita que se encoja verticalmente */
   margin: 0 auto 1.2rem;
   border-radius: 50%;
   overflow: hidden;
-  border: 3px solid var(--bg-light);
-  box-shadow: var(--shadow-sm);
   position: relative;
   background: var(--primary-color);
+  box-shadow: var(--shadow-sm);
+  border: 3px solid var(--bg-light);
+  flex-shrink: 0;   /* Evita que los contenedores Flex/Grid deformen el círculo */
 }
 
 .collab-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
+}
+
+.collab-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top; /* Centra el encuadre en el rostro */
+}
+
+/* Ajuste específico para encuadrar la imagen de Bryan */
+.collab-img-bryan {
+  object-position: center 40%; /* Sube la imagen para enfocar mejor el rostro */
 }
 
 /* Placeholder elegante para quienes no tienen foto */
@@ -1284,4 +1300,95 @@ body.nav-open { overflow: hidden; }
     padding: 0.8rem;
     border-radius: 16px;
   }
+}
+
+/* ==========================================================================
+   EFECTO TARJETA GIRATORIA (FLIP CARD) PARA DOCENTES
+   ========================================================================== */
+.collaborator-card.flip-card {
+  perspective: 1000px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  height: 340px; /* Altura fija para que el giro sea uniforme */
+}
+
+/* Contenedor que realiza el giro */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+/* Activa el giro al pasar el cursor o al dar clic/touch (.flipped) */
+.collaborator-card.flip-card:hover .flip-card-inner,
+.collaborator-card.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Caras frontal y trasera */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 1.8rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Cara Frontal */
+.flip-card-front {
+  background: var(--white);
+}
+
+/* Cara Trasera */
+.flip-card-back {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--green-dark) 100%);
+  color: var(--white);
+  transform: rotateY(180deg);
+  justify-content: flex-start;
+  overflow-y: auto;
+}
+
+.flip-card-back h4 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--accent-gold);
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  padding-bottom: 0.3rem;
+  width: 100%;
+}
+
+.collab-bio {
+  font-size: 0.82rem;
+  color: #E2E8F0;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+/* Indicador visual discreto de que la tarjeta se puede girar */
+.flip-hint {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.flip-hint i {
+  color: var(--green-eco);
 }

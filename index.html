@@ -124,23 +124,23 @@
 
   <!-- Navbar -->
   <header class="navbar">
-  <a href="index.html" class="logo-container">
-    <span class="unam-badge">UNAM</span>
-    <div class="logo-text">
-      <span class="title">EDUCS: Espacio Digital Universitario de Ciencias Sociales</span>
-      <span class="subtitle">Licenciatura en Informática</span>
-    </div>
-  </a>
-  <nav>
-    <ul class="nav-links">
-      <li><a href="index.html#inicio">Inicio</a></li>
-      <li><a href="index.html#proyeccion">Asignaturas</a></li>
-      <li><a href="index.html#eventos">Eventos</a></li>
-      <li><a href="Colaboradores.html">Colaboradores</a></li>
-      <li><a href="index.html#acerca">Créditos</a></li>
-    </ul>
-  </nav>
-</header>
+    <a href="index.html" class="logo-container">
+      <span class="unam-badge">UNAM</span>
+      <div class="logo-text">
+        <span class="title">EDUCS: Espacio Digital Universitario de Ciencias Sociales</span>
+        <span class="subtitle">Licenciatura en Informática</span>
+      </div>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#proyeccion">Asignaturas</a></li>
+        <li><a href="index.html#eventos">Eventos</a></li>
+        <li><a href="Colaboradores.html">Colaboradores</a></li>
+        <li><a href="index.html#acerca">Créditos</a></li>
+      </ul>
+    </nav>
+  </header>
 
   <!-- Hero -->
   <section id="inicio" class="hero">
@@ -148,8 +148,7 @@
     <div class="hero-content">
       <div class="hero-logos">
         <img src="./imagenes/Logo_fesc.png" alt="Logo fesc" class="hero-logo">
-        <img src="./imagenes/logoEDUCS.png" alt="Logo EDUCS" class="hero-logo"
-        >
+        <img src="./imagenes/logoEDUCS.png" alt="Logo EDUCS" class="hero-logo">
         <img src="./imagenes/Escudo-UNAM-escalable.svg" alt="Logo UNAM" class="hero-logo">
       </div>
       <p>En este sitio se encuentran alojados materiales didácticos digitales relacionados con las asignaturas impartidas desde el departamento de Ciencias Sociales para todas las Licenciaturas de la Facultad de Estudios Superiores Cuautitlán - UNAM.</p>
@@ -177,7 +176,7 @@
           <button class="arrow-btn" id="prevSubject" aria-label="Anterior">
             <i class="fa-solid fa-chevron-left"></i>
           </button>
-          <span id="subjectCounter" class="subject-counter">1 / 4</span>
+          <span id="subjectCounter" class="subject-counter">1 / 5</span>
           <button class="arrow-btn" id="nextSubject" aria-label="Siguiente">
             <i class="fa-solid fa-chevron-right"></i>
           </button>
@@ -185,16 +184,14 @@
       </div>
 
       <!-- Título del tema actual -->
-      <h3 id="currentThemeTitle" class="theme-title">Finanzas y Modelos de Negocio</h3>
+      <h3 id="currentThemeTitle" class="theme-title">Disciplinas Económicas</h3>
 
       <!-- Grid de tarjetas -->
       <div id="subjectGrid" class="roadmap-grid"></div>
     </div>
   </section>
 
-    <!-- ============================================================ -->
-  <!-- EVENTOS Y ACTIVIDADES                                        -->
-  <!-- ============================================================ -->
+  <!-- EVENTOS Y ACTIVIDADES -->
   <section id="eventos" class="events-section">
     <div class="container">
       <div class="section-header">
@@ -204,7 +201,7 @@
 
       <!-- Filtros por estado -->
       <div class="events-filters" role="tablist" aria-label="Filtrar eventos">
-        <button class="filter-btn active" data-filter="all"  role="tab" aria-selected="true">Todos</button>
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
         <button class="filter-btn" data-filter="next" role="tab" aria-selected="false">Próximos</button>
         <button class="filter-btn" data-filter="live" role="tab" aria-selected="false">En Curso</button>
         <button class="filter-btn" data-filter="done" role="tab" aria-selected="false">Finalizados</button>
@@ -242,7 +239,7 @@
             { 
               title: "Plan de Negocios para la Exportación", 
               desc: "Estructuración de modelos de negocio con impacto socioambiental positivo.", 
-              degree: "Licenciatura en Contaduria — UNAM",
+              degree: "Licenciatura en Contaduría — UNAM",
               icon: "fa-chart-line", 
               status: "active", 
               url: "./Plan_Negocios.html" 
@@ -250,7 +247,7 @@
             { 
               title: "Análisis Socioeconómico de México", 
               desc: "Fundamentos financieros para la gestión de recursos en proyectos sustentables.", 
-              degree: "Licenciatura en Contaduria — UNAM",
+              degree: "Licenciatura en Contaduría — UNAM",
               icon: "fa-calculator", 
               status: "active", 
               url: "./Contabilidad_Basica.html" 
@@ -258,7 +255,7 @@
             { 
               title: "Microeconomía", 
               desc: "Análisis del comportamiento de agentes individuales y asignación de recursos.", 
-              degree: "Licenciatura en Administracion — UNAM",
+              degree: "Licenciatura en Administración — UNAM",
               icon: "fa-chart-pie", 
               status: "active", 
               url: "./Microeconomia.html" 
@@ -266,7 +263,7 @@
             { 
               title: "Macroeconomía", 
               desc: "Estudio de agregados económicos globales y políticas públicas socioambientales.", 
-              degree: "Licenciatura en Administracion — UNAM",
+              degree: "Licenciatura en Administración — UNAM",
               icon: "fa-landmark", 
               status: "active", 
               url: "./Macroeconomia.html" 
@@ -274,7 +271,7 @@
           ]
         },
         {
-          name: "Disciplinas Económicas",
+          name: "Disciplinas Económicas (Complemento)",
           subjects: [
             { 
               title: "Economía General", 
@@ -285,7 +282,7 @@
               url: "./Economia_General.html" 
             },
             { 
-              title: "Económia Aplicada", 
+              title: "Economía Aplicada", 
               desc: "Evaluación del desarrollo histórico y estructural de la economía nacional.", 
               degree: "Licenciatura en Informática — UNAM",
               icon: "fa-map-location-dot", 
@@ -324,7 +321,36 @@
           ]
         },
         {
-          name: "Disciplinas Filosóficas y Metodológia",
+          name: "Herramientas de Apoyo",
+          subjects: [
+            { 
+              title: "Lenguaje R", 
+              desc: "Entorno de programación estadístico y gráfico fundamental para el análisis socioambiental.", 
+              degree: "Software Libre — CRAN",
+              icon: "fa-code", 
+              status: "active", 
+              url: "https://cran.r-project.org/" 
+            },
+            { 
+              title: "RStudio Desktop", 
+              desc: "Entorno de desarrollo integrado (IDE) avanzado con resaltado de sintaxis y depurador.", 
+              degree: "IDE de Desarrollo — Posit",
+              icon: "fa-laptop-code", 
+              status: "active", 
+              url: "https://posit.co/downloads" 
+            },
+            { 
+              title: "Posit Cloud", 
+              desc: "Accede y trabaja directamente con RStudio desde tu navegador web sin instalación local.", 
+              degree: "Acceso en la Nube — Posit",
+              icon: "fa-cloud", 
+              status: "active", 
+              url: "https://posit.cloud/" 
+            }
+          ]
+        },
+        {
+          name: "Disciplinas Filosóficas y Metodología",
           subjects: [
             { 
               title: "Análisis de Textos Administrativos", 
@@ -374,24 +400,25 @@
         );
       };
 
-      // Función para generar el HTML de cada tarjeta (con la carrera 'degree' incluida)
       const cardHTML = (s) => {
         const isPriority = s.status === 'priority';
         const isActive = s.status === 'active';
+        const isExternal = s.url.startsWith('http');
         const badgeClass = (isPriority || isActive) ? 'active' : '';
         const badgeText = isPriority ? 'Prioridad 1' : (isActive ? 'Disponible' : 'Próximamente');
+        const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
         
         const content = `
           <span class="status-badge ${badgeClass}">${badgeText}</span>
           <i class="fa-solid ${s.icon} card-icon"></i>
           <h3>${s.title}</h3>
           <p class="card-desc">${s.desc}</p>
-          <span class="card-degree"><i class="fa-solid fa-graduation-cap"></i> ${s.degree}</span>
+          <span class="card-degree"><i class="fa-solid ${isExternal ? 'fa-arrow-up-right-from-square' : 'fa-graduation-cap'}"></i> ${s.degree}</span>
         `;
 
         if (isActive) {
           return `
-            <a href="${s.url}" class="roadmap-card ${isPriority ? 'highlight' : ''}">
+            <a href="${s.url}" ${targetAttr} class="roadmap-card ${isPriority ? 'highlight' : ''}">
               ${content}
             </a>
           `;
@@ -410,7 +437,7 @@
         if (filtered) {
           if (filtered.length === 0) {
             themeTitle.textContent = 'Sin resultados';
-            grid.innerHTML = '<p class="empty-msg">No se encontraron asignaturas que coincidan con tu búsqueda.</p>';
+            grid.innerHTML = '<p class="empty-msg">No se encontraron asignaturas o herramientas que coincidan con tu búsqueda.</p>';
             counter.textContent = '0 / 0';
             prevBtn.disabled = true;
             nextBtn.disabled = true;
@@ -460,9 +487,6 @@
   </script>
 
   <script>
-  /* ============================================================
-     CATÁLOGO DE EVENTOS — datos editables
-     ============================================================ */
   document.addEventListener('DOMContentLoaded', () => {
     const events = [
       {
@@ -472,7 +496,7 @@
         time: '09:00 – 18:00 hrs',
         place: 'Auditorio FESC',
         mode: 'Presencial',
-        status: 'next'   // next | live | done
+        status: 'next'
       },
       {
         day: '20', month: 'Ene',
@@ -504,7 +528,7 @@
     ];
 
     const statusLabels = {
-      next: { text: 'Próximo',  cls: 'next' },
+      next: { text: 'Próximo', cls: 'next' },
       live: { text: 'En curso', cls: 'live' },
       done: { text: 'Finalizado', cls: 'done' }
     };
@@ -548,7 +572,6 @@
       }).join('');
     };
 
-    /* Filtros */
     document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.filter-btn').forEach(b => {
